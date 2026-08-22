@@ -1374,6 +1374,10 @@ video {
 .border-t-transparent {
   border-top-color: transparent;
 }
+.bg-\[\#25D366\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(37 211 102 / var(--tw-bg-opacity, 1));
+}
 .bg-accent {
   background-color: var(--accent);
 }
@@ -1709,6 +1713,10 @@ video {
 }
 .text-secondary-foreground {
   color: var(--secondary-foreground);
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 .underline-offset-4 {
   text-underline-offset: 4px;
@@ -2104,6 +2112,11 @@ video {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.hover\:bg-\[\#1ebe5b\]:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 190 91 / var(--tw-bg-opacity, 1));
+}
+
 .hover\:bg-accent:hover {
   background-color: var(--accent);
 }
@@ -2223,6 +2236,18 @@ video {
 
 .focus-visible\:outline-1:focus-visible {
   outline-width: 1px;
+}
+
+.focus-visible\:outline-2:focus-visible {
+  outline-width: 2px;
+}
+
+.focus-visible\:outline-offset-2:focus-visible {
+  outline-offset: 2px;
+}
+
+.focus-visible\:outline-accent:focus-visible {
+  outline-color: var(--accent);
 }
 
 .focus-visible\:outline-ring:focus-visible {

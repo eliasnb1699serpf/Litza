@@ -7,7 +7,7 @@ module {
   public let businessInfo : Types.BusinessInfo = {
     name = "Litza";
     tagline = "Arbitraje, derecho y economía";
-    phone = "663-163-14-86";
+    phone = "+52 6631631486";
     email = "contacto@litza.mx";
     address = "Avenida Paseo de los Triunfadores 116, Cumbres 5to Sector, 64610 Monterrey, NL, México";
     openingHours = [
@@ -97,6 +97,13 @@ module {
       role = "Directora de análisis económico";
       bio = "Economista con doctorado, lidera el análisis de datos empresariales y la consultoría económica del despacho.";
       photo = "https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=640";
+    },
+    {
+      id = 3;
+      name = "Lic. Alejandro Neri Serrano";
+      role = "Cofundador · Fiscalía";
+      bio = "Especialista en materia fiscal, con amplia experiencia en la defensa y representación de contribuyentes ante autoridades fiscales, así como en la resolución de controversias y procedimientos ante la fiscalía.";
+      photo = "https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&w=640";
     },
   ];
 

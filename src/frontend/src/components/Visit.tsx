@@ -1,4 +1,5 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { useGetBusinessInfo } from "../hooks/useQueries";
 import BookingForm from "./BookingForm";
 
@@ -55,7 +56,20 @@ export default function Visit() {
                   <dt className="text-sm font-semibold uppercase tracking-wider text-background/60">
                     Teléfono
                   </dt>
-                  <dd className="mt-1">{info.phone}</dd>
+                  <dd className="mt-1 flex flex-wrap items-center gap-3">
+                    <span>{info.phone}</span>
+                    <a
+                      href="https://wa.me/526631631486"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Chatear por WhatsApp al +52 663 163 1486"
+                      data-ocid="visit.whatsapp_link"
+                      className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-[#1ebe5b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                      <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+                      WhatsApp
+                    </a>
+                  </dd>
                 </div>
               </div>
               <div className="flex items-start gap-4">
